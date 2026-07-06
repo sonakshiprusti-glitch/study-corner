@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌸 My Cozy Study Corner</title>
+  <style>
+    :root {
+      --bg-color: #FFF5F5;
+      --card-bg: #FFFFFF;
+      --text-main: #6C5B7B;
+      --accent-pink: #FFB7B2;
+      --accent-pink-hover: #FF8B94;
+      --header-bg: #FFE5EC;
+      
+      --urgent-bg: #FFD2D2;
+      --urgent-text: #D93838;
+      --important-bg: #FFEAA7;
+      --important-text: #B78A00;
+      --deferred-bg: #E2F0CB;
+      --deferred-text: #557A46;
+      
+      --progress-bg: #E8F0FE;
+      --notstarted-bg: #ECEFF1;
+      --notstarted-text: #607D8B;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      margin: 0;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 30px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    header {
+      grid-column: 1 / -1;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: var(--text-main);
+    }
+
+    header p {
+      margin: 5px 0 0 0;
+      font-style: italic;
+      opacity: 0.8;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(255, 183, 178, 0.15);
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse
